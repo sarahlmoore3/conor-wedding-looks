@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conor's Wedding Looks</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #faf9f7;
+      color: #2c2c2c;
+    }
+
+    header {
+      background-color: #1b3a5c;
+      color: white;
+      text-align: center;
+      padding: 60px 24px 48px;
+    }
+
+    header .eyebrow {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #a8c4d8;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 6vw, 56px);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    header h1 em {
+      font-style: italic;
+      color: #d4b8a0;
+    }
+
+    header p {
+      font-size: 15px;
+      font-weight: 300;
+      color: #c5d8e6;
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-weight: 600;
+      color: #1b3a5c;
+      white-space: nowrap;
+    }
+
+    .section-header .line {
+      flex: 1;
+      height: 1px;
+      background: #d8cfc4;
+    }
+
+    .section-header .tag {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #8a9db0;
+      white-space: nowrap;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid #e8e2da;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 8px 28px rgba(27, 58, 92, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .card-img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      background-color: #eee;
+      display: block;
+    }
+
+    .card-body {
+      padding: 16px 18px 20px;
+    }
+
+    .card-brand {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #8a9db0;
+      margin-bottom: 4px;
+    }
+
+    .card-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: #2c2c2c;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .card-note {
+      font-size: 13px;
+      color: #7a7068;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-price {
+      font-size: 14px;
+      font-weight: 500;
+      color: #1b3a5c;
+    }
+
+    .card-link {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: white;
+      background-color: #1b3a5c;
+      padding: 7px 14px;
+      border-radius: 2px;
+      text-decoration: none;
+      transition: background-color 0.15s ease;
+    }
+
+    .card-link:hover {
+      background-color: #d4b8a0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 48px 24px;
+      font-size: 13px;
+      color: #a8a09a;
+    }
+
+    footer span {
+      color: #d4b8a0;
+    }
+
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .section { padding: 40px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="eyebrow">A little something from Sarah</p>
+    <h1>Conor's <em>Wedding</em><br>& Honeymoon Looks</h1>
+    <p>Cape Cod · France · Greece — pieces that work for all of it.</p>
+  </header>
+
+  <nav style="background: white; border-bottom: 1px solid #e8e2da; position: sticky; top: 0; z-index: 100;">
+    <ul style="list-style: none; display: flex; justify-content: center; gap: 8px; padding: 0 24px; margin: 0; overflow-x: auto; white-space: nowrap;">
+      <li><a href="#tops" style="display: block; padding: 16px 14px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #1b3a5c; text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; transition: border-color 0.15s;">Tops &amp; Sweaters</a></li>
+      <li><a href="#dresses" style="display: block; padding: 16px 14px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #1b3a5c; text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; transition: border-color 0.15s;">Dresses</a></li>
+      <li><a href="#bottoms" style="display: block; padding: 16px 14px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #1b3a5c; text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; transition: border-color 0.15s;">Bottoms</a></li>
+      <li><a href="#accessories" style="display: block; padding: 16px 14px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #1b3a5c; text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; transition: border-color 0.15s;">Shoes &amp; Accessories</a></li>
+      <li><a href="#totals" style="display: block; padding: 16px 14px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #1b3a5c; text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; transition: border-color 0.15s;">Totals</a></li>
+    </ul>
+  </nav>
+
+  <!-- TOPS & SWEATERS -->
+  <section class="section" id="tops">
+    <div class="section-header">
+      <h2>Tops &amp; Sweaters</h2>
+      <div class="line"></div>
+      <span class="tag">8 pieces</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <img class="card-img" src="https://images.quince.com/5yZSadyZ7DGxz25kMbp5V/77a25f2d9627b0b54e31cd81ed8484fa/W-WVN-1-WHT-2672_EDITED.jpg?w=1600&q=50&h=2000&reqOrigin=website-ssr" alt="100% Linen Short Sleeve Popover Top" />
+        <div class="card-body">
+          <p class="card-brand">Quince</p>
+          <p class="card-name">100% Linen Short Sleeve Popover Top in White</p>
+          <p class="card-note">Layer over the maxi dress or wear alone — versatile anchor piece.</p>
+          <div class="card-footer">
+            <span class="card-price">$42</span>
+            <a class="card-link" href="https://www.quince.com/women/100-linen-short-sleeve-popover-top?color=white&gender=women" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://images.quince.com/6vpYDnoNevrabibXDxWus5/772fbfef19a054315c56ec60b6de83fd/W-BLO-24-WHT-1099_EDITED.jpg?w=1600&q=50&h=2000&reqOrigin=website-ssr" alt="100% European Linen Tank" />
+        <div class="card-body">
+          <p class="card-brand">Quince</p>
+          <p class="card-name">100% European Linen Tank in White</p>
+          <p class="card-note">A perfect base layer — pairs with everything.</p>
+          <div class="card-footer">
+            <span class="card-price">$32</span>
+            <a class="card-link" href="https://www.quince.com/women/linen-tank-top?color=white&gender=women" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.gap.com/webcontent/0062/045/646/cn62045646.jpg" alt="UltraSoft Denim Oversized Camp Shirt" />
+        <div class="card-body">
+          <p class="card-brand">Gap</p>
+          <p class="card-name">UltraSoft Denim Oversized Camp Shirt</p>
+          <p class="card-note">Throw over a swimsuit or with shorts — effortlessly preppy.</p>
+          <div class="card-footer">
+            <span class="card-price">$70</span>
+            <a class="card-link" href="https://www.gap.com/browse/product.do?pid=896110002&vid=1&pcid=3047159&cid=3047240" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.gap.com/webcontent/0062/250/145/cn62250145.jpg" alt="Seersucker Plaid Oversized Shirt" />
+        <div class="card-body">
+          <p class="card-brand">Gap</p>
+          <p class="card-name">Seersucker Plaid Oversized Shirt in Light Blue Gingham</p>
+          <p class="card-note">Classic preppy — pairs perfectly with the matching shorts.</p>
+          <div class="card-footer">
+            <span class="card-price">$71</span>
+            <a class="card-link" href="https://www.gap.com/browse/product.do?pid=896327012&vid=1&pcid=3047159&cid=3047240" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.jcrew.com/s7-img-facade/CT119_WT0002_m?hei=1950&crop=0,0,1560,0" alt="Embroidered Eyelet Top in Linen" />
+        <div class="card-body">
+          <p class="card-brand">J.Crew</p>
+          <p class="card-name">Embroidered Eyelet Top in Linen</p>
+          <p class="card-note">Romantic and easy — perfect for a warm evening in Greece.</p>
+          <div class="card-footer">
+            <span class="card-price">$124</span>
+            <a class="card-link" href="https://www.jcrew.com/p/womens/categories/clothing/shirts-and-tops/embroidered-eyelet-top-in-linen/CT119?color_name=white" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.jcrew.com/s7-img-facade/CV184_YA0247_m?hei=1700&crop=0,0,1360,0" alt="Boyfriend Jersey Ballet-Sleeve Top in Stripe" />
+        <div class="card-body">
+          <p class="card-brand">J.Crew</p>
+          <p class="card-name">Boyfriend Jersey Ballet-Sleeve Top in Stripe</p>
+          <p class="card-note">Classic Breton stripe energy — works on a boat or a café terrace.</p>
+          <div class="card-footer">
+            <span class="card-price">$55</span>
+            <a class="card-link" href="https://www.jcrew.com/p/womens/categories/clothing/tees-and-tanks/boyfriend-jersey-ballet-sleeve-top-in-stripe/CV184?color_name=red-blue-multi" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://images.quince.com/5okG65XO5aaPVduwcSEq5w/85b63a91da5fcb6b9d421166438c9dd1/W-SWT-207-IVO_01_EDITED.jpg?w=1600&q=50&h=2000&reqOrigin=website-ssr" alt="Mongolian Cashmere Dolman Sleeve Henley Sweater" />
+        <div class="card-body">
+          <p class="card-brand">Quince</p>
+          <p class="card-name">Mongolian Cashmere Dolman Sleeve Henley Sweater in Ivory</p>
+          <p class="card-note">The sweater to throw over everything — cozy on Cape Cod evenings, chic in Paris.</p>
+          <div class="card-footer">
+            <span class="card-price">$90</span>
+            <a class="card-link" href="https://www.quince.com/women/100-mongolian-cashmere-dolman-sleeve-henley-sweater?color=ivory" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.jcrew.com/s7-img-facade/CT980_SR9583_m?hei=1950&crop=0,0,1560,0" alt="2025 Rollneck Sweater with Sardine Intarsia" />
+        <div class="card-body">
+          <p class="card-brand">J.Crew</p>
+          <p class="card-name">2025 Rollneck™ Sweater with Sardine Intarsia</p>
+          <p class="card-note">So Cape Cod it hurts — the sardines are everything.</p>
+          <div class="card-footer">
+            <span class="card-price">$128</span>
+            <a class="card-link" href="https://www.jcrew.com/m/womens/categories/clothing/sweaters/rollneck/2025-rollnecktrade-sweater-with-sardine-intarsia/ME617?color_name=navy-sardines" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr style="border:none; border-top: 1px solid #e8e2da; margin: 0 24px;" />
+
+  <!-- DRESSES -->
+  <section class="section" id="dresses">
+    <div class="section-header">
+      <h2>Dresses</h2>
+      <div class="line"></div>
+      <span class="tag">2 pieces</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <img class="card-img" src="https://www.gap.com/webcontent/0062/274/225/cn62274225.jpg" alt="Linen-Blend Embroidered Cami Maxi Dress" />
+        <div class="card-body">
+          <p class="card-brand">Gap</p>
+          <p class="card-name">Linen-Blend Embroidered Button-Front Cami Maxi Dress</p>
+          <p class="card-note">Throw a light sweater over this for a breezy Cape Cod day.</p>
+          <div class="card-footer">
+            <span class="card-price">$148</span>
+            <a class="card-link" href="https://www.gap.com/browse/product.do?pid=897640012&vid=1&pcid=13658&cid=13658" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.gap.com/webcontent/0062/242/608/cn62242608.jpg" alt="Lace-Trim Mini Dress" />
+        <div class="card-body">
+          <p class="card-brand">Gap</p>
+          <p class="card-name">Lace-Trim Mini Dress in Fresh White</p>
+          <p class="card-note">Sweet and summery — great for a dinner out anywhere.</p>
+          <div class="card-footer">
+            <span class="card-price">$100</span>
+            <a class="card-link" href="https://www.gap.com/browse/product.do?pid=877695022&vid=1&pcid=3047159&cid=3047240" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr style="border:none; border-top: 1px solid #e8e2da; margin: 0 24px;" />
+
+  <!-- BOTTOMS -->
+  <section class="section" id="bottoms">
+    <div class="section-header">
+      <h2>Bottoms</h2>
+      <div class="line"></div>
+      <span class="tag">2 pieces</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <img class="card-img" src="https://www.gap.com/webcontent/0062/250/151/cn62250151.jpg" alt="Seersucker Plaid Boxer Shorts" />
+        <div class="card-body">
+          <p class="card-brand">Gap</p>
+          <p class="card-name">4" Seersucker Plaid Boxer Shorts in Light Blue Gingham</p>
+          <p class="card-note">Wear as a matching set with the shirt or mix and match.</p>
+          <div class="card-footer">
+            <span class="card-price">$60</span>
+            <a class="card-link" href="https://www.gap.com/browse/product.do?pid=896714012&vid=1&pcid=3047159&cid=3047240" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://images.quince.com/2lpOgPobZyJqUyhbTdYmwm/944565e3669091ca3412da5a60b56a96/W-PNT-40-BAYOLI_01_EDITED.jpg" alt="100% European Linen Wide Leg Pants" />
+        <div class="card-body">
+          <p class="card-brand">Quince</p>
+          <p class="card-name">100% European Linen Wide-Leg Pants</p>
+          <p class="card-note">Easy, breezy bottoms — pairs with the tanks and tops for any destination.</p>
+          <div class="card-footer">
+            <span class="card-price">$42</span>
+            <a class="card-link" href="https://www.quince.com/women/women-s-100-european-linen-wide-leg-pant" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr style="border:none; border-top: 1px solid #e8e2da; margin: 0 24px;" />
+
+  <!-- SHOES & ACCESSORIES -->
+  <section class="section" id="accessories">
+    <div class="section-header">
+      <h2>Shoes &amp; Accessories</h2>
+      <div class="line"></div>
+      <span class="tag">2 pieces</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <img class="card-img" src="https://www.jcrew.com/s7-img-facade/CJ833_BR8826?hei=1950&crop=0,0,1560,0" alt="Fisherman Jelly Sandals" />
+        <div class="card-body">
+          <p class="card-brand">J.Crew</p>
+          <p class="card-name">Fisherman Jelly Sandals in Elm Wood</p>
+          <p class="card-note">Water-ready and walkable — perfect for cobblestones or the beach.</p>
+          <div class="card-footer">
+            <span class="card-price">$90</span>
+            <a class="card-link" href="https://www.jcrew.com/m/womens/categories/shoes/jelly/fisherman-jelly-sandals/MQ035?color_name=elm-wood" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://images.quince.com/23DQUSBr9voFRnQNz5zpkt/892794d71092da29efb89a7de77886f2/W--365-BON-33251_EDITED.jpg?w=1600&q=50&h=2000&reqOrigin=website-ssr" alt="Italian Leather Slide Sandal" />
+        <div class="card-body">
+          <p class="card-brand">Quince</p>
+          <p class="card-name">Italian Leather Slide Sandal</p>
+          <p class="card-note">Minimal and chic — slips on for a café run or an evening stroll.</p>
+          <div class="card-footer">
+            <span class="card-price">$72</span>
+            <a class="card-link" href="https://www.quince.com/women/leather-slide-sandal" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://images.quince.com/7EnNFCiJFU2mrTobEhVHIR/810f001348d5e812a867aabfdfc35144/W--210-CASH_196403.jpg?w=1600&q=50&h=2000&reqOrigin=website-ssr" alt="100% Leather Huarache Flat" />
+        <div class="card-body">
+          <p class="card-brand">Quince</p>
+          <p class="card-name">100% Leather Huarache Flat</p>
+          <p class="card-note">Woven and strappy — perfect for Greece, best seller and low stock.</p>
+          <div class="card-footer">
+            <span class="card-price">$72</span>
+            <a class="card-link" href="https://www.quince.com/women/women-s-leather-woven-flat" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="https://www.jcrew.com/s7-img-facade/F1722_NA6219?hei=1950&crop=0,0,1560,0" alt="Packable Straw Hat" />
+        <div class="card-body">
+          <p class="card-brand">J.Crew</p>
+          <p class="card-name">Packable Straw Hat</p>
+          <p class="card-note">Squishes into your bag and bounces back — essential for all three destinations.</p>
+          <div class="card-footer">
+            <span class="card-price">—</span>
+            <a class="card-link" href="https://www.jcrew.com/p/womens/categories/accessories/scarves-and-gloves/hats/packable-straw-hat/F1722" target="_blank">Shop</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="totals" style="max-width: 600px; margin: 0 auto; padding: 0 24px 60px;">
+    <div class="section-header">
+      <h2>The Totals</h2>
+      <div class="line"></div>
+    </div>
+    <table style="width:100%; border-collapse: collapse; font-size: 14px;">
+      <thead>
+        <tr style="border-bottom: 1px solid #d8cfc4;">
+          <th style="text-align:left; padding: 8px 0; color: #8a9db0; font-weight: 500; letter-spacing: 1px; font-size: 11px; text-transform: uppercase;">Item</th>
+          <th style="text-align:right; padding: 8px 0; color: #8a9db0; font-weight: 500; letter-spacing: 1px; font-size: 11px; text-transform: uppercase;">List</th>
+          <th style="text-align:right; padding: 8px 0; color: #8a9db0; font-weight: 500; letter-spacing: 1px; font-size: 11px; text-transform: uppercase;">Your Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Gap — Linen-Blend Embroidered Maxi Dress</td>
+          <td style="text-align:right; color: #a8a09a; text-decoration: line-through;">$148</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$104</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Gap — Lace-Trim Mini Dress</td>
+          <td style="text-align:right; color: #a8a09a; text-decoration: line-through;">$100</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$70</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Gap — Denim Oversized Camp Shirt</td>
+          <td style="text-align:right; color: #a8a09a; text-decoration: line-through;">$70</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$49</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Gap — Seersucker Plaid Oversized Shirt</td>
+          <td style="text-align:right; color: #a8a09a; text-decoration: line-through;">$71</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$50</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Gap — Seersucker Plaid Boxer Shorts</td>
+          <td style="text-align:right; color: #a8a09a; text-decoration: line-through;">$60</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$42</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Quince — Linen Short Sleeve Popover Top</td>
+          <td style="text-align:right; color: #a8a09a;">$42</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$42</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Quince — European Linen Tank</td>
+          <td style="text-align:right; color: #a8a09a;">$32</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$32</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Quince — Cashmere Dolman Henley Sweater</td>
+          <td style="text-align:right; color: #a8a09a;">$90</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$90</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">J.Crew — Sardine Rollneck Sweater</td>
+          <td style="text-align:right; color: #a8a09a;">$128</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$128</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">J.Crew — Ballet Sleeve Stripe Top</td>
+          <td style="text-align:right; color: #a8a09a;">$55</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$55</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">J.Crew — Fisherman Jelly Sandals</td>
+          <td style="text-align:right; color: #a8a09a;">$90</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$90</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">J.Crew — Embroidered Eyelet Linen Top</td>
+          <td style="text-align:right; color: #a8a09a;">$124</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$124</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Quince — Linen Wide-Leg Pants</td>
+          <td style="text-align:right; color: #a8a09a;">$42</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$42</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">J.Crew — Packable Straw Hat</td>
+          <td style="text-align:right; color: #a8a09a;">—</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">—</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Quince — Italian Leather Slide Sandal</td>
+          <td style="text-align:right; color: #a8a09a;">$72</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$72</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f0ece6;">
+          <td style="padding: 10px 0; color: #2c2c2c;">Quince — 100% Leather Huarache Flat</td>
+          <td style="text-align:right; color: #a8a09a;">$72</td>
+          <td style="text-align:right; font-weight: 500; color: #1b3a5c;">$72</td>
+        </tr>
+        <tr>
+          <td style="padding: 14px 0 0; font-family: 'Playfair Display', serif; font-size: 16px; color: #1b3a5c; font-weight: 600;">Total</td>
+          <td style="text-align:right; padding-top: 14px; color: #a8a09a; text-decoration: line-through;">$1,196</td>
+          <td style="text-align:right; padding-top: 14px; font-weight: 600; font-size: 16px; color: #1b3a5c;">$1,062</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top: 16px; font-size: 12px; color: #a8a09a;">* Gap prices reflect 30% off with code YOURS. Pick your favorites — aim for around $500!</p>
+  </section>
+
+  <footer>
+    Made with love by Sarah <span>♡</span>
+  </footer>
+
+</body>
+</html>
